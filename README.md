@@ -9,9 +9,12 @@ I build mobile and web products that real people use: a reading app on Google Pl
 ### Now
 
 - **Co-Founder & CTO at [Marketiv](https://marketiv.id)**, a marketplace that connects Indonesian MSMEs with local micro-creators. I lead the Next.js web platform and co-built the Appwrite backend for Midtrans payments, escrow and creator withdrawals. The team was funded by P2MW 2026 and received Juara Harapan 2 at KMI EXPO 2026.
-- **Mobile Software Engineer Intern at Mangcoding**, where I'm the main contributor to [BookMate](https://play.google.com/store/apps/details?id=com.mangcoding.bookmate2) on Google Play (286 of 326 commits, Flutter and Supabase).
 - **Freelance full-stack developer** for local businesses: a clinic information system, a finance system for a garment manufacturer, and an ERP for a motorcycle gear brand.
 - **Studying** Informatics Engineering at Universitas Nusa Putra (expected 2027) and following the Next-Gen AI Engineer path at Asah led by Dicoding.
+
+### Previously
+
+- **Mobile Software Engineer Intern at Mangcoding** (Feb to Oct 2026), where I was the main contributor to [BookMate](https://play.google.com/store/apps/details?id=com.mangcoding.bookmate2) on Google Play (286 of 326 commits, Flutter and Supabase).
 
 ### Selected work
 
